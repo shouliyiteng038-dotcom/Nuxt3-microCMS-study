@@ -1,0 +1,173 @@
+html {
+  font-size: 16px;
+}
+
+body {
+  color: #2b2a27;
+  background-color: #ffffff;
+  font-family:
+    "Noto Sans JP",
+    "Yu Gothic",
+    "YuGothic",
+    "Meiryo",
+    sans-serif;
+}
+
+img {
+  max-width: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* メイン */
+.container {
+  padding: 80px 20px 20px 20px;
+  text-align: center;
+}
+
+/* セクション */
+.section {
+  margin-top: 30px;
+  padding: 20px
+}
+
+.section--products {
+  background-color: #cce1f6;
+  border-radius: 10px;
+}
+
+.section__title {
+  display: inline-block;
+  padding: 5px 10px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border-bottom: double 5px #727171;
+}
+
+/* 商品リスト */
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, auto);
+  text-align: center;
+  margin-top: 30px;
+  gap: 16px;
+}
+
+.products__item {
+  padding: 20px;
+  background-color: #f3eeee;
+  border: solid 1px #727171;
+  border-radius: 10px;
+}
+
+.products__title {
+  display: inline-block;
+  padding: 3px 30px;
+  font-size: 1.25rem;
+  color: #2b2a27;
+  background-color: #eeefd8;
+  border-radius: 10px;
+  transition: 0.3s;
+  text-decoration: underline;
+}
+
+.products__title:hover {
+  opacity: 0.3;
+}
+
+.products__img {
+  height: auto;
+  margin-top: 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.products__img:hover {
+  opacity: 0.3;
+}
+
+/* 商品 */
+.product {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #cce1f6;
+}
+
+.product__contents {
+  display: flex;
+  gap: 16px;
+}
+
+.product__info {
+  width: 48%;
+  flex: 1;
+}
+
+.product__title {
+  display: inline-block;
+  padding: 3px 30px;
+  font-size: 2.5rem;
+  border-bottom: double 5px #727171;
+}
+
+.product__body {
+  font-size: 1rem;
+  margin-top: 30px;
+  padding: 10px;
+  background-color: #ffffff;
+  border: solid 1px #2b2a27;
+  border-radius: 10px;
+}
+
+.product__money {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #ffffff;
+  border: solid 1px #2b2a27;
+  border-radius: 10px;
+}
+
+.product__img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.product__button {
+  display: inline-block;
+  padding: 15px 40px;
+  margin-top: 30px;
+  color: #2b2a27;
+  font-size: 1.25rem;
+  font-weight: bold;
+  border: solid 2px #2b2a27;
+  border-radius: 10px;
+  background-color: #ffffff;
+  transition: 0.3s;
+}
+
+.product__button:hover {
+  background-color: #727171;
+  opacity: 0.5;
+}
+
+@media (max-width: 600px) {
+  .products {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 450px) {
+  .products {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
