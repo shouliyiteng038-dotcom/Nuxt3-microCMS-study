@@ -1,36 +1,8 @@
-<!-- <script setup lang="ts">
-  import { ref } from 'vue'
-
-  // メニューが開いているかどうかを管理
-  const isOpen = ref(false)
-
-  const toggleMenu = () => {
-    isOpen.value = !isOpen.value
-  }
-</script> -->
-
 <template>
   <header id="header" class="header">
     <NuxtLink to="/">
       <h1 class="header__title">学習用サイト</h1>
     </NuxtLink>
-
-        <!-- ハンバーガーボタン -->
-    <!-- <button class="menu-btn" @click="toggleMenu">
-      <span :class="{ open: isOpen }"></span>
-      <span :class="{ open: isOpen }"></span>
-      <span :class="{ open: isOpen }"></span>
-    </button> -->
-
-    <!-- ナビゲーションメニュー -->
-    <!-- <nav class="nav" :class="{ open: isOpen }">
-      <ul>
-        <li><NuxtLink to="/">Home</NuxtLink></li>
-        <li><NuxtLink to="/">About</NuxtLink></li>
-        <li><NuxtLink to="/">Blog</NuxtLink></li>
-        <li><NuxtLink to="/">Contact</NuxtLink></li>
-      </ul>
-    </nav> -->
   </header>
 </template>
 
