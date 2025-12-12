@@ -12,8 +12,8 @@ export default defineNuxtConfig({
 
   app: {
     // baseURL: '/webtest/practice_shuri/Nuxt-microCMS/check/',
-    baseURL: '/webtest/practice_shuri/Nuxt-microCMS/kakuninn/',
-    buildAssetsDir: '_nuxt/',
+    // baseURL: '/webtest/practice_shuri/Nuxt-microCMS/kakuninn/',
+    // buildAssetsDir: '_nuxt/',
     head: {
       link: [
         {rel: 'icon', href: './favicon.ico'},
